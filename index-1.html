@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب التأسر للمحاماة والاستشارات القانونية</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        p, .accordion-body, .case-card p {
+            color: #c5a572 !important;
+        }
+        
+        body {
+            background-image: url('https://g.top4top.io/p_3692qtyf90.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* تطبيق اللون الذهبي والحركة على العناوين */
+        h1, h2, h3, h4, h5, h6 {
+            color: #ffffff!important;
+            display: inline-block;
+            animation: goldGlow 3s infinite ease-in-out;
+            font-weight: bold;
+        }
+
+        * {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+        }
+        
+        :root {
+            --primary-color: #1a1a2e;
+            --secondary-color: #c5a572;
+            --accent-color: #8b7355;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+        
+        body {
+            overflow-x: hidden;
+            font-weight: 600;
+        }
+        
+        /* Header & Navigation */
+        .navbar {
+            background: white !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 0;
+        }
+        
+        .navbar-brand {
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--primary-color) !important;
+            letter-spacing: 0.5px;
+        }
+        
+        .navbar-brand span {
+            color: var(--secondary-color);
+        }
+        
+        .nav-link {
+            color: var(--text-color) !important;
+            font-weight: 800;
+            margin: 0 10px;
+            transition: color 0.3s;
+            font-size: 18px;
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(26,26,46,0.95), rgba(139,115,85,0.9)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%231a1a2e" width="1200" height="600"/><path fill="%23c5a572" opacity="0.1" d="M0 300L50 280C100 260 200 220 300 200C400 180 500 180 600 200C700 220 800 260 900 280C1000 300 1100 300 1150 300L1200 300L1200 600L1150 600C1100 600 1000 600 900 600C800 600 700 600 600 600C500 600 400 600 300 600C200 600 100 600 50 600L0 600Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            position: relative;
+        }
+        
+        .hero-section h1 {
+            font-size: 58px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+        
+        .hero-section p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: 700;
+            line-height: 1.8;
+        }
+        
+        .btn-custom {
+            background: var(--secondary-color);
+            color: white;
+            padding: 16px 45px;
+            border-radius: 30px;
+            font-weight: 900;
+            border: none;
+            transition: all 0.3s;
+            font-size: 18px;
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-custom:hover {
+            background: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(197,165,114,0.4);
+            color: white;
+        }
+        
+        /* Services Section */
+        .services-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 48px;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+        
+        .section-title p {
+            font-size: 20px;
+            font-weight: 600;
+        }
+        
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-color);
+            display: block;
+            margin: 15px auto;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(197,165,114,0.3);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+            color: white;
+        }
+        
+        .service-card h4 {
+            font-size: 26px;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            letter-spacing: 0.3px;
+        }
+        
+        .service-card p {
+            font-weight: 600;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+        
+        /* Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 52px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 20px;
+            font-weight: 700;
+        }
+        
+        /* Cases Section */
+        .cases-section {
+            padding: 80px 0;
+        }
+        
+        .case-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            margin-bottom: 30px;
+            border: 2px solid transparent;
+        }
+        
+        .case-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(197,165,114,0.3);
+            border-color: var(--secondary-color);
+        }
+        
+        .case-badge {
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            padding: 8px 20px;
+            display: inline-block;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .case-card h4 {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .case-card p {
+            font-weight: 600;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+        
+        .case-card .card-body {
+            padding: 30px;
+        }
+        
+        /* About Section */
+        .about-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+        
+        .about-content h3 {
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .about-content p {
+            font-size: 18px;
+            line-height: 1.9;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .feature-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .feature-box i {
+            color: var(--secondary-color);
+            font-size: 28px;
+            margin-left: 15px;
+        }
+        
+        .feature-box h5 {
+            display: inline-block;
+            font-weight: 900;
+            font-size: 22px;
+            color: var(--primary-color);
+        }
+        
+        .feature-box p {
+            margin-top: 10px;
+            margin-bottom: 0;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        
+        /* Map Section */
+        .map-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            height: 500px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .location-info {
+            background: var(--primary-color);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            height: 100%;
+        }
+        
+        .location-info h3 {
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 30px;
+        }
+        
+        .location-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+        }
+        
+        .location-item i {
+            font-size: 28px;
+            color: var(--secondary-color);
+            margin-left: 20px;
+            min-width: 40px;
+        }
+        
+        .location-item h5 {
+            font-size: 22px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+        
+        .location-item p {
+            margin: 0;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.6;
+        }
+        
+        /* Appointment Section */
+        .appointment-section {
+            padding: 80px 0;
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .appointment-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .appointment-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            font-weight: 900;
+            font-size: 36px;
+        }
+        
+        .form-control, .form-select {
+            padding: 14px;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            margin-bottom: 20px;
+            transition: border 0.3s;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        
+        .form-control:focus, .form-select:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 0.2rem rgba(197,165,114,0.25);
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            padding: 80px 0;
+        }
+        
+        .contact-info {
+            background: var(--light-bg);
+            padding: 40px;
+            border-radius: 15px;
+            height: 100%;
+        }
+        
+        .contact-info h3 {
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 25px;
+        }
+        
+        .contact-item i {
+            font-size: 26px;
+            color: var(--secondary-color);
+            margin-left: 20px;
+            min-width: 40px;
+        }
+        
+        .contact-item h6 {
+            font-weight: 900;
+            font-size: 20px;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+        
+        .contact-item p {
+            margin: 0;
+            font-weight: 600;
+            font-size: 17px;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer h5 {
+            font-weight: 900;
+            font-size: 24px;
+            margin-bottom: 25px;
+            color: var(--secondary-color);
+        }
+        
+        .footer p {
+            line-height: 1.8;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 700;
+            font-size: 17px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 45px;
+            margin-left: 10px;
+            transition: all 0.3s;
+            font-size: 20px;
+        }
+        
+        .social-icons a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 65px;
+            height: 65px;
+            bottom: 30px;
+            left: 30px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 35px;
+            box-shadow: 2px 2px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            transform: scale(1.1);
+            color: white;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 38px;
+            }
+            
+            .hero-section p {
+                font-size: 18px;
+            }
+            
+            .section-title h2 {
+                font-size: 34px;
+            }
+            
+            .stat-number {
+                font-size: 40px;
+            }
+            
+            .map-container {
+                height: 350px;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-balance-scale"></i> مكتب <span>التأسر</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cases">القضايا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#location">الموقع</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">اتصل بنا</a>
+                    </li>
+                </ul>
+                <a href="#appointment" class="btn btn-custom">احجز موعد</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1>مكتب التأسر للمحاماة والاستشارات القانونية</h1>
+                    <p>نحن نوفر لك الحماية القانونية الشاملة والدعم المهني في جميع القضايا</p>
+                    <a href="#appointment" class="btn btn-custom btn-lg">
+                        <i class="fas fa-calendar-check"></i> احجز استشارة 
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="500">0</span>
+                        <div class="stat-label">قضية ناجحة</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="1200">0</span>
+                        <div class="stat-label">عميل راضٍ</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="15">0</span>
+                        <div class="stat-label">سنة خبرة</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="98">0</span>
+                        <div class="stat-label">% نسبة النجاح</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا القانونية</h2>
+                <p>نقدم مجموعة شاملة من الخدمات القانونية المتخصصة</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h4>القضايا التجارية</h4>
+                        <p>نقدم المشورة القانونية الكاملة للشركات والمؤسسات التجارية في جميع المعاملات والنزاعات</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4>القضايا العقارية</h4>
+                        <p>متخصصون في كافة المعاملات العقارية من بيع وشراء ونزاعات الملكية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>الأحوال الشخصية</h4>
+                        <p>نتعامل مع قضايا الزواج والطلاق والحضانة والميراث بكل حساسية واحترافية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h4>القضايا الجنائية</h4>
+                        <p>دفاع قوي وفعال في جميع القضايا الجنائية مع حماية حقوقك القانونية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4>قضايا العمل</h4>
+                        <p>نحمي حقوق الموظفين وأصحاب العمل في جميع النزاعات العمالية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>التحكيم والوساطة</h4>
+                        <p>حل النزاعات بطرق ودية وفعالة خارج أروقة المحاكم</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="cases-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>نماذج من قضايانا الناجحة</h2>
+                <p>أمثلة على قضايا حققنا فيها نتائج متميزة لموكلينا</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="case-card">
+                        <div class="card-body">
+                            <span class="case-badge">قضية تجارية</span>
+                            <h4>نزاع تجاري كبير</h4>
+                            <p>نجحنا في تسوية نزاع تجاري معقد بين شركتين كبيرتين وحققنا تعويضاً قدره 500 مليون دينار لصالح موكلنا.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="case-card">
+                        <div class="card-body">
+                            <span class="case-badge">قضية عقارية</span>
+                            <h4>استرداد ملكية عقار</h4>
+                            <p>استطعنا استرداد ملكية عقار تجاري بقيمة 2 مليار دينار بعد نزاع قانوني استمر لسنوات.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="case-card">
+                        <div class="card-body">
+                            <span class="case-badge">قضية جنائية</span>
+                            <h4>تبرئة كاملة</h4>
+                            <p>حققنا تبرئة كاملة لموكلنا في قضية جنائية خطيرة من خلال تقديم أدلة قوية ودفاع محكم.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="case-card">
+                        <div class="card-body">
+                            <span class="case-badge">أحوال شخصية</span>
+                            <h4>حضانة الأطفال</h4>
+                            <p>نجحنا في ضمان حضانة الأطفال لموكلتنا مع تأمين كافة حقوقهم المالية والمعنوية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h3>عن مكتب التأسر للمحاماة</h3>
+                        <p>مكتب التأسر للمحاماة والاستشارات القانونية هو أحد المكاتب الرائدة في العراق، متخصص في تقديم الخدمات القانونية المتكاملة للأفراد والشركات.</p>
+                        <p>نفخر بخبرتنا الطويلة التي تمتد لأكثر من 15 عاماً في مختلف المجالات القانونية، ونلتزم بتقديم أعلى مستويات الخدمة المهنية والسرية التامة لموكلينا.</p>
+                        <p>فريقنا مكون من محامين متخصصين ومستشارين قانونيين ذوي خبرة عالية في التعامل مع أكثر القضايا تعقيداً.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="feature-box">
+                        <i class="fas fa-check-circle"></i>
+                        <h5>الاحترافية والخبرة</h5>
+                        <p>فريق من المحامين المتخصصين بخبرة تزيد عن 15 عاماً</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-shield-alt"></i>
+                        <h5>السرية التامة</h5>
+                        <p>نحافظ على سرية معلومات موكلينا بشكل مطلق</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-clock"></i>
+                        <h5>الاستجابة السريعة</h5>
+                        <p>نلتزم بالرد على استفساراتكم في أسرع وقت ممكن</p>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fas fa-trophy"></i>
+                        <h5>نسبة نجاح عالية</h5>
+                        <p>نفخر بتحقيق نسبة نجاح تصل إلى 98% في قضايانا</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="location" class="map-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>موقعنا</h2>
+                <p>تفضل بزيارتنا في مكتبنا الرئيسي</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3338.4842893942977!2d44.4052873!3d33.3127828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDE4JzQ2LjAiTiA0NMKwMjQnMTkuMCJF!5e0!3m2!1sar!2siq!4v1234567890" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="location-info">
+                        <h3>معلومات الموقع</h3>
+                        <div class="location-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>العنوان</h5>
+                                <p>بغداد، العراق<br>مكتبنا</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>الهاتف</h5>
+                                <p>+964 774 101 1470</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5>أوقات العمل</h5>
+                                <p>السبت - الخميس<br>9:00 صباحاً - 6:00 مساءً<br>الجمعة: مغلق</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <i class="fas fa-directions"></i>
+                            <div>
+                                <h5>كيفية الوصول</h5>
+                                <p>يقع مكتبنا في موقع مركزي سهل الوصول بالقرب من المعالم الرئيسية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">احجز موعد استشارة</h2>
+                <p style="color: rgba(255,255,255,0.9);">املأ النموذج وسنتواصل معك لتحديد موعد مناسب</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="appointmentForm" class="appointment-form">
+                        <h3>طلب موعد</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="الاسم الكامل" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="البريد الإلكتروني" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="tel" class="form-control" placeholder="رقم الهاتف" required>
+                            </div>
+                            <div class="col-md-6">
+                                <select class="form-select" required>
+                                    <option value="">نوع القضية</option>
+                                    <option>قضايا تجارية</option>
+                                    <option>قضايا عقارية</option>
+                                    <option>أحوال شخصية</option>
+                                    <option>قضايا جنائية</option>
+                                    <option>قضايا عمالية</option>
+                                    <option>استشارة قانونية</option>
+                                    <option>أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="time" class="form-control" required>
+                            </div>
+                        </div>
+                        <textarea class="form-control" rows="4" placeholder="تفاصيل القضية أو الاستشارة المطلوبة..." required></textarea>
+                        <button type="submit" class="btn btn-custom btn-lg w-100">
+                            <i class="fas fa-calendar-check"></i> تأكيد الموعد
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>تواصل معنا</h2>
+                <p>نحن هنا للإجابة على استفساراتكم</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-info">
+                        <h3>معلومات التواصل</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h6>العنوان</h6>
+                                <p>بغداد، العراق<br>مكتبنا</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h6>الهاتف</h6>
+                                <p>+964 774 101 1470</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h6>البريد الإلكتروني</h6>
+                                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1f7e736b7e6c6d737e685f78727e7673317c7072">[email&#160;protected]</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h6>ساعات العمل</h6>
+                                <p>السبت - الخميس: 9:00 - 18:00<br>الجمعة: مغلق</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <form id="contactForm" class="appointment-form">
+                        <h3>أرسل لنا رسالة</h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="الاسم الكامل" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="البريد الإلكتروني" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="tel" class="form-control" placeholder="رقم الهاتف" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="الموضوع" required>
+                            </div>
+                        </div>
+                        <textarea class="form-control" rows="5" placeholder="رسالتك..." required></textarea>
+                        <button type="submit" class="btn btn-custom btn-lg">
+                            <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2>الأسئلة الشائعة</h2>
+                <p>إجابات سريعة على تساؤلاتكم القانونية</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item mb-3 border-0 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    ما هي تكلفة الاستشارة القانونية؟
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    الاستشارة الأولى مجانية تماماً. بعد ذلك، يتم تحديد التكلفة بناءً على نوع القضية ومدى تعقيدها. نحن نقدم أسعاراً تنافسية وعادلة مع إمكانية التفاوض على خطط الدفع.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    كم من الوقت تستغرق القضية عادة؟
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    تختلف المدة حسب طبيعة القضية وإجراءات المحاكم، لكننا نلتزم بمتابعة الإجراءات بأسرع وقت ممكن وإبقاء الموكل على اطلاع دائم بكل التطورات.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    هل تقدمون استشارات عبر الهاتف أو الإنترنت؟
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    نعم، نوفر خدمة الاستشارات عن بُعد لضمان راحتكم، ويمكنكم حجز موعد لذلك عبر الموقع أو الواتساب مباشرة.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 shadow-sm">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    ما هي نسبة نجاح قضاياكم؟
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    نفخر بتحقيق نسبة نجاح متميزة تصل إلى 98% في مختلف التخصصات، وذلك بفضل فريقنا المتخصص ودراستنا الدقيقة لكل قضية.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>عن المكتب</h5>
+                    <p>مكتب التأسر للمحاماة والاستشارات القانونية - مكتب محاماة محترف متخصص في تقديم الخدمات القانونية المتكاملة. نفخر بخبرتنا في خدمة موكلينا وحماية حقوقهم القانونية.</p>
+                    <div class="social-icons mt-3">
+                        <a href="https://www.facebook.com/profile.php?id=61555724475177" target="_blank" title="فيسبوك">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/altasr.law?igsh=MTBmZTMxOXFkbzI1Mg==" target="_blank" title="انستغرام">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@altasr.law?_r=1&_t=ZS-93mUXfhBsFZ" target="_blank" title="تيك توك">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>روابط سريعة</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#cases">القضايا</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#location">الموقع</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>الخدمات</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">قضايا تجارية</a></li>
+                        <li><a href="#">قضايا عقارية</a></li>
+                        <li><a href="#">أحوال شخصية</a></li>
+                        <li><a href="#">قضايا جنائية</a></li>
+                        <li><a href="#">قضايا عمالية</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>النشرة البريدية</h5>
+                    <p>اشترك لتصلك آخر الأخبار القانونية والتحديثات</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="بريدك الإلكتروني">
+                            <button class="btn btn-custom" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 40px 0 20px;">
+            <div class="text-center">
+                <p class="mb-0">© 2024 مكتب التأسر للمحاماة والاستشارات القانونية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/9647741011470" class="whatsapp-float" target="_blank" title="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Counter Animation
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-count'));
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current);
+                }
+            }, 30);
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        if (counter.textContent === '0') {
+                            animateCounter(counter);
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form Submissions
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            button.innerHTML = '<span class="loading"></span> جاري الإرسال...';
+            button.disabled = true;
+
+            setTimeout(() => {
+                alert('تم إرسال طلب الموعد بنجاح! سنتواصل معك قريباً.');
+                this.reset();
+                button.innerHTML = originalText;
+                button.disabled = false;
+            }, 2000);
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            button.innerHTML = '<span class="loading"></span> جاري الإرسال...';
+            button.disabled = true;
+
+            setTimeout(() => {
+                alert('تم إرسال رسالتك بنجاح! سنرد عليك في أقرب وقت ممكن.');
+                this.reset();
+                button.innerHTML = originalText;
+                button.disabled = false;
+            }, 2000);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Add animation class on scroll
+        const animateElements = document.querySelectorAll('.service-card, .case-card');
+        const animateObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animatio
